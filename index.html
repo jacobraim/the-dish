@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f5ed">
+<title>The Dish | Washingtonian</title>
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="masthead"><div class="mast-inner"><span class="brand">WASHINGTONIAN</span><div class="head-actions"><button id="statsBtn" class="icon-btn" aria-label="Statistics" title="Statistics">▥</button><button id="helpBtn" class="icon-btn" aria-label="How to play" title="How to play">?</button></div></div></header>
+<main>
+<section class="intro"><div class="kicker">THE DAILY RESTAURANT GAME</div><h1>The Dish<span>.</span></h1><p>How well do you know the DC-area dining scene?</p></section>
+<section id="preview" class="preview" aria-label="Preview games"><span>Team preview</span><nav id="days"></nav></section>
+<section class="game" aria-label="Restaurant guessing game">
+<div class="game-heading"><div><span id="gameNumber" class="small"></span><h2>Guess the restaurant</h2></div><span id="counter"></span></div>
+<div id="progress" class="progress" aria-hidden="true"></div>
+<ol id="clues" class="clues"></ol>
+<div id="playArea">
+<form id="guessForm" autocomplete="off">
+<label for="guess">Your guess</label><div class="search-wrap"><input id="guess" type="text" placeholder="Search or enter a restaurant" role="combobox" aria-autocomplete="list" aria-controls="suggestions" aria-expanded="false" spellcheck="false"><ul id="suggestions" role="listbox" hidden></ul></div>
+<button class="primary" id="submit" type="submit" disabled>Submit guess</button>
+</form>
+<button id="skip" class="skip" type="button">Reveal next clue <span>→</span></button>
+<p id="feedback" role="status" aria-live="polite"></p>
+<div id="history"></div>
+</div>
+<div id="result" hidden aria-live="polite"></div>
+</section>
+<section class="how"><h2>How to play</h2><p>Identify a restaurant in DC, Maryland or Virginia in six clues or fewer. Each incorrect guess or skip reveals the next clue. The fewer clues you need, the better your score.</p><p>New games arrive at 6 AM Eastern.</p></section>
+<footer>© Washingtonian · The Dish</footer>
+</main>
+<dialog id="helpDialog"><button class="close" aria-label="Close">×</button><h2>How to play</h2><p>Guess the restaurant using up to six clues. Start with one clue and enter any DC-area restaurant name. Suggestions are there to help, but you can type your own answer.</p><p>Every incorrect guess or skip reveals another clue. You get one guess with the final clue. Guess correctly as early as possible!</p><p>After playing, share your results without spoiling the restaurant.</p></dialog>
+<dialog id="statsDialog"><button class="close" aria-label="Close">×</button><h2>Your statistics</h2><div id="statsContent"></div></dialog>
+</body></html>
